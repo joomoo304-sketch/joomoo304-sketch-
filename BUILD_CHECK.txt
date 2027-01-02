@@ -1,0 +1,6 @@
+Static checks performed:
+- Node.js JavaScript syntax check: passed.
+- HTML parser check: passed.
+- Removed hard-coded default admin credentials, localStorage password/session storage, passHash and single-row yaseer_state usage.
+- SQL structurally reviewed but not executed on the user's Supabase project.
+- Run the SQL and follow the Arabic README before using the cloud version.
